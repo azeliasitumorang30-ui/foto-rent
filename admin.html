@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin</title>
+</head>
+<body>
+
+<h1>Dashboard Admin</h1>
+
+<h3>Total Penyewa : {{total_penyewa}}</h3>
+
+<table border="1" cellpadding="10">
+
+<tr>
+<th>ID</th>
+<th>Nama</th>
+<th>Telepon</th>
+<th>Barang</th>
+<th>Total</th>
+<th>Tanggal</th>
+</tr>
+
+{% for d in data %}
+<tr>
+<td>{{d[0]}}</td>
+<td>{{d[1]}}</td>
+<td>{{d[2]}}</td>
+<td>{{d[3]}}</td>
+<td>{{d[4]}}</td>
+<td>{{d[5]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
